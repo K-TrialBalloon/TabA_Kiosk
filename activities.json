@@ -34,70 +34,120 @@
 
     {
         "type": "once",
-        "date": "2026-11-01",
+        "date": "2026-12-01",
         "start": "10:30",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "activity",
         "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
-        "text": "Hand Therapy in the Library;Option - Drumfit in the Great Hall"
+        "text": "Hand Therapy in the Library;Option - Curling in the Great Hall"
     },
 
 
     {
         "type": "once",
-        "date": "2026-11-02",
-        "start": "10:30",
+        "date": "2026-12-02",
+        "start": "10:00",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "routine",
+        "audioline": "Cheema, Go for Brain Games in the Great Hall. Ring bell if you need help. Activity ",
+        "text": "Brain Games at the Great Hall"
+    },
+
+    {
+        "type": "once",
+        "date": "2026-12-02",
+        "start": "11:00",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "routine",
         "audioline": "Cheema, Go for Exercises in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Choir at the Great Hall"
+        "text": "Exercises at the Great Hall"
     },
 
 
     
     {
         "type": "once",
-        "date": "2026-11-05",
+        "date": "2026-12-03",
         "start": "10:30",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "activity",
         "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
-        "text": "Hand Therapy in the Library"
+        "text": "Hand Therapy in the Library;Option - Rhythm Band in Great Hall"
     },
 
+       
     {
         "type": "once",
-        "date": "2026-11-03",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
-        "text": "Hand Therapy in the Library"
-    },
-
-    {
-        "type": "once",
-        "date": "2026-11-04",
+        "date": "2026-12-07",
         "start": "10:00",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "activity",
-        "audioline": "Cheema, Go for Brain Games in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Brain Games in Great Hall"
+        "audioline": "Cheema, Go for Music Art in the Parlor. Ring bell if you need help. Activity ",
+        "text": "Music Art in the Parlor"
+    },
+
+    
+    {
+        "type": "once",
+        "date": "2026-12-08",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
+        "text": "Hand Therapy in the Library"
     },
 
     {
         "type": "once",
-        "date": "2026-11-04",
+        "date": "2026-12-09",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Chair Yoga in the Library. Ring bell if you need help. Activity ",
+        "text": "Chair Yoga in the Library"
+    },
+
+    {
+        "type": "once",
+        "date": "2026-12-09",
+        "start": "11:00",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "routine",
+        "audioline": "Cheema, Go for Exercises in the Great Hall. Ring bell if you need help. Activity ",
+        "text": "Exercises at the Great Hall"
+    },
+
+    {
+        "type": "once",
+        "date": "2026-12-10",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
+        "text": "Hand Therapy in the Library;Option - Heartbeats in Great Hall"
+    },
+
+    {
+        "type": "once",
+        "date": "2026-12-11",
         "start": "11:00",
         "lead": 10,
         "lag": 5,
@@ -109,20 +159,56 @@
 
     {
         "type": "once",
-        "date": "2026-11-07",
+        "date": "2026-12-15",
         "start": "10:30",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "activity",
-        "audioline": "Cheema, Go for Shuffleboard in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Shuffleboard in the Great Hall"
+        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
+        "text": "Hand Therapy in the Library"
     },
 
+    {
+        "type": "once",
+        "date": "2026-12-17",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
+        "text": "Hand Therapy in the Library"
+    },
+
+
+    {
+        "type": "once",
+        "date": "2026-12-19",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Christmas Singing in the Great Hall. Ring bell if you need help. Activity ",
+        "text": "Christmas Singing in Great Hall"
+    },
     
     {
         "type": "once",
-        "date": "2026-11-10",
+        "date": "2026-12-21",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Hockey Club in the Library. Ring bell if you need help. Activity ",
+        "text": "Hockey Club in the Library"
+    },  
+
+    {
+        "type": "once",
+        "date": "2026-12-22",
         "start": "10:30",
         "lead": 10,
         "lag": 5,
@@ -134,165 +220,93 @@
 
     {
         "type": "once",
-        "date": "2026-11-12",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
-        "text": "Hand Therapy in the Library"
-    },
-
-    
-    {
-        "type": "once",
-        "date": "2026-11-13",
-        "start": "11:00",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Exercises in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Exercises at the Great Hall"
-    },
-
-    {
-        "type": "once",
-        "date": "2026-11-17",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
-        "text": "Hand Therapy in the Library"
-    },
-
-    {
-        "type": "once",
-        "date": "2026-11-18",
+        "date": "2026-12-23",
         "start": "10:00",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
-        "catg": "activity",
+        "catg": "routine",
         "audioline": "Cheema, Go for Brain Games in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Brain Games in Great Hall"
+        "text": "Brain Games at the Great Hall"
     },
-    
+
     {
         "type": "once",
-        "date": "2026-11-18",
+        "date": "2026-12-23",
         "start": "11:00",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
-        "catg": "activity",
+        "catg": "routine",
         "audioline": "Cheema, Go for Exercises in the Great Hall. Ring bell if you need help. Activity ",
         "text": "Exercises at the Great Hall"
-    },  
-
-    {
-        "type": "once",
-        "date": "2026-11-19",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Drum Fit in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Drum Fit in the Great Hall"
-    },  
-
-    {
-        "type": "once",
-        "date": "2026-11-20",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Music Therapy in the Living Room. Ring bell if you need help. Activity ",
-        "text": "Music Therapy in the Living Room"
     },
 
     {
         "type": "once",
-        "date": "2026-11-24",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Axe Throwing in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Axe Throwing in the Great Hall;Option - Hand Therapy in the Library"
-    },
-
-    {
-        "type": "once",
-        "date": "2026-11-26",
+        "date": "2026-12-24",
         "start": "10:30",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "activity",
         "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
-        "text": "Hand Therapy in the Library;Option - Ryhthm Band in the Great Hall"
+        "text": "Hand Therapy in the Library"
     },
 
     {
         "type": "once",
-        "date": "2026-11-27",
+        "date": "2026-12-29",
         "start": "10:30",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
         "catg": "activity",
-        "audioline": "Cheema, Go for Advanced Jeopardy in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Advanced Jeopardy in Great Hall"
+        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
+        "text": "Hand Therapy in the Library;Option - Roll or no Roll in Great Hall"
     },
 
     {
         "type": "once",
-        "date": "2026-11-27",
+        "date": "2026-12-30",
+        "start": "10:00",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "routine",
+        "audioline": "Cheema, Go for Brain Games in the Great Hall. Ring bell if you need help. Activity ",
+        "text": "Brain Games at the Great Hall"
+    },
+
+    {
+        "type": "once",
+        "date": "2026-12-30",
         "start": "11:00",
         "lead": 10,
         "lag": 5,
         "priority": "normal",
-        "catg": "activity",
+        "catg": "routine",
         "audioline": "Cheema, Go for Exercises in the Great Hall. Ring bell if you need help. Activity ",
         "text": "Exercises at the Great Hall"
     },
 
 
-    {
-        "type": "once",
-        "date": "2026-11-28",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Bean Bag Toss in the Great Hall. Ring bell if you need help. Activity ",
-        "text": "Bean Bag Toss in the Great Hall"
-    },
-
-    {
-        "type": "once",
-        "date": "2026-11-30",
-        "start": "10:30",
-        "lead": 10,
-        "lag": 5,
-        "priority": "normal",
-        "catg": "activity",
-        "audioline": "Cheema, Go for Bread Baking in the Living Room. Ring bell if you need help. Activity ",
-        "text": "Bread Baking in the Living Room"
-    },
-
-
-  
     
+
+    {
+        "type": "once",
+        "date": "2026-12-31",
+        "start": "10:30",
+        "lead": 10,
+        "lag": 5,
+        "priority": "normal",
+        "catg": "activity",
+        "audioline": "Cheema, Go for Hand Therapy in the Library. Ring bell if you need help. Activity ",
+        "text": "Hand Therapy in the Library;Option - Armchair Travel Band in the Living Room"
+    },
+
+    
+        
     {
         "type": "weekly",
         "days": [4],
@@ -302,7 +316,7 @@
         "priority": "normal",
         "catg": "activity",
         "audioline": "Cheema, Go for Event in the Parlor. Ring bell if you need help. Activity ",
-        "text": "Nov 5 is Bingo;Nov 12 is Tai Chi Performance;Nov 19 is Pub Night"
+        "text": "Dec 3 is Paint Night;Dec 17 is Christmas Movie Night"
     },
 
             
